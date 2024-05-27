@@ -1,32 +1,29 @@
 ## BioHackathon 2024 schedule
 
 - Sun, 25th August
-  -  Workshop at the [TBA](TBA)
-    - 9:00 Registration opens
-    - 10:00-15:00 Talks & Warm-up session
-      - Talks on essential information and sharing state-of-the-art technologies
-      - Warm-up session to form hacking groups and set a goal for each group by assembling the ideas -> Replaced with self-introduction
-    - 15:20 move to the BioHackathon venue in Shodoshima island by bus and ferry
-      - 17:30 arrive at the [Olivean Shodoshima](https://olivean.com/en/)
+  -  Opening workshop at the [TBA](TBA) (around the Fukushima station)
+    - 12:00 Registration opens
+    - 13:00-17:00 Talks & Warm-up session
+      - Talks on essential information
+      - Warm-up session for self-introduction
+    - 17:00 move to the BioHackathon venue by bus
     - 19:00 - 21:00 Dinner
 - Mon, 26th August - Thu, 29th August
-  - Hackathon at the [TBA](TBA) incl. excursion on Wed 28th
+  - Hackathon
   - 7:00 - 9:00  Breakfast
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
-  - 14:00 - 18:30 Hackathon
-  - 18:30 - 21:00 Dinner
+  - 14:00 - 19:00 Hackathon
+  - 19:00 - 21:00 Dinner
 - Fri, 30th August
-  - Hackathon and Writethon (aka BioHackrXiv-thon, summary write up) at the [TBA](TBA)
+  - Hackathon and Writethon (aka BioHackrXiv-thon, summary write up)
   - 7:00 - 9:00  Breakfast
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
-  - 14:00 - 18:30 Writethon
-  - 18:30 - 21:00 Dinner (BBQ + Somen-nagashi)
+  - 14:00 - 19:00 Writethon
+  - 19:00 - 21:00 Dinner
 - Sat, 31st August
-  - Wrap-up at the [TBA](TBA)
+  - Final wrap-up
   - 09:00-12:00 Wrap-up
   - 12:00-13:00 Lunch
-  - 13:00 move to Takamatsu city by bus and ferry
-    - 15:10 arrive at the Takamatsu station
-    - 15:50 arrive at the Takamatsu airport
+  - 13:00 move to Fukushima station by bus
