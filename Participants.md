@@ -5,11 +5,13 @@
 | Alberto Labarga | Barcelona Supercomputing Center (BSC), Spain | [LinkedIn](https://www.linkedin.com/in/albertolabarga/) |
 | Andra Waagmeester | Micelio, Belgium | [SCHOLIA](https://scholia.toolforge.org/author/Q19845625) |
 | Claude Nanjo | University of Utah, USA | [LinkedIn](https://www.LinkedIn.com/in/claudenanjo) |
+| Daniel Fernández-Álvarez | Universidad de Oviedo, Spain | |
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Gos Micklem | University of Cambridge, UK | [WWW](http://www.micklemlab.org) |
 | Jerven Tjalling Bolleman | SIB Swiss Institute of Bioinformatics, Switzerland | |
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | [WWW](https://labra.weso.es/) |
 | Mark D Wilkinson | CBGP UPM/INIA-CSIC, Spain | |
+| Michel Dumontier | Maastricht University, Netherlands | |
 | Orion Buske | PhenoTips, Canada | [LinkedIn](https://ca.linkedin.com/in/orion-buske) |
 | Robert Hoehndorf | King Abdullah University of Science and Technology (KAUST), Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/cbrc/people/person/robert-hoehndorf) |
 |------|-------------|----|
