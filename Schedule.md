@@ -1,8 +1,8 @@
 ## BioHackathon 2024 schedule
 
 - Sun, 25th August
-  -  Opening workshop at the [TBA](TBA) (around the Fukushima station)
-    - 12:00 Registration opens
+  -  Opening workshop at the [Grandpark Hotel Excel Fukushima Ebisu](https://grandpark-ex.jp/fukushima/)
+    - 12:30 Registration opens
     - 13:00-17:00 Talks & Warm-up session
       - Talks on essential information
       - Warm-up session for self-introduction
