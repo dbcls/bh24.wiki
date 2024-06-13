@@ -10,7 +10,6 @@
 | Gos Micklem | University of Cambridge, UK | [WWW](http://www.micklemlab.org) |
 | Jerven Tjalling Bolleman | SIB Swiss Institute of Bioinformatics, Switzerland | |
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | [WWW](https://labra.weso.es/) |
-| Mark D Wilkinson | CBGP UPM/INIA-CSIC, Spain | |
 | Michel Dumontier | Maastricht University, Netherlands | |
 | Orion Buske | PhenoTips, Canada | [LinkedIn](https://ca.linkedin.com/in/orion-buske) |
 | Robert Hoehndorf | King Abdullah University of Science and Technology (KAUST), Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/cbrc/people/person/robert-hoehndorf) |
