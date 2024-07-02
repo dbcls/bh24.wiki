@@ -12,7 +12,6 @@
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | [WWW](https://labra.weso.es/) |
 | Michel Dumontier | Maastricht University, Netherlands | |
 | Orion Buske | PhenoTips, Canada | [LinkedIn](https://ca.linkedin.com/in/orion-buske) |
-| Robert Hoehndorf | King Abdullah University of Science and Technology (KAUST), Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/cbrc/people/person/robert-hoehndorf) |
 |------|-------------|----|
 | Hirokazu Chiba | Database Center for Life Science (DBCLS), Japan | |
 | Keiko Sakuma | Database Center for Life Science (DBCLS), Japan | |
