@@ -30,7 +30,7 @@
 | Jerven Tjalling Bolleman | SIB Swiss Institute of Bioinformatics, Switzerland | [ LinkedIn ](https://www.linkedin.com/in/jervenbolleman/) |
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | [ www ](https://labra.weso.es/) |
 | Julia Koblitz | Leibniz-Institute DSMZ-German Collection of Microorganisms and Cell Cultures (DSMZ), Germany | [ LinkedIn ](https://www.linkedin.com/in/julia-koblitz-529281148) |
-| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [ GitHub ](https://github.com/yamaken37, https://github.com/rikenbit/WormTensor,) |
+| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [ GitHub1 ](https://github.com/yamaken37), [ GitHub2 ](https://github.com/rikenbit/WormTensor,) |
 | Key-Sun Choi | Konyang University, South Korea | [ LinkedIn ](https://www.linkedin.com/in/key-sun-choi-9a94759/) |
 | Kiyoko Flora Aoki-Kinoshita | Soka University, Glycan and Life Systems Integration Center, Japan | [ LinkedIn ](https://jp.linkedin.com/in/kiyokof) |
 | Kohei Hidaka | Biological Resource Center, NITE (NBRC), Japan |  |
@@ -49,8 +49,8 @@
 | Norio Shinkai | RIKEN, Japan |  |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC), Netherlands | [ LinkedIn ](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips, Canada | [ LinkedIn ](https://www.linkedin.com/in/orion-buske/) |
-"| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) Faculty of Medicine, Chiang Mai University, Thailand
-Thai Bioinformatics Research Network (TBRN), Thailand | [ GitHub ](https://github.com/baboment) |"
+| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) Faculty of Medicine, Chiang Mai University, Thailand
+Thai Bioinformatics Research Network (TBRN), Thailand | [ GitHub ](https://github.com/baboment) |
 | Risa Otsuka | National Institute of Technology and Evaluation (NITE), Japan |  |
 | Russell Young Neches | Kyoto University Institute for Chemical Research, Japan | [ www ](https://vort.org/) |
 | Ruwan Rangika Liyanage | Soka University GaLSIC, Japan | [ LinkedIn ](www.linkedin.com/in/ruwan27) |
