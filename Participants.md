@@ -30,7 +30,7 @@
 | Jerven Tjalling Bolleman | SIB Swiss Institute of Bioinformatics, Switzerland | [ LinkedIn ](https://www.linkedin.com/in/jervenbolleman/) |
 | Jose Emilio Labra Gayo | University of Oviedo, Spain | [ www ](https://labra.weso.es/) |
 | Julia Koblitz | Leibniz-Institute DSMZ-German Collection of Microorganisms and Cell Cultures (DSMZ), Germany | [ LinkedIn ](https://www.linkedin.com/in/julia-koblitz-529281148) |
-| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [ GitHub1 ](https://github.com/yamaken37), [ GitHub2 ](https://github.com/rikenbit/WormTensor,) |
+| Kentaro Yamamoto | Kentaro Yamamoto, Genome Analytics Japan Inc. (GAJ), Japan | [ GitHub1 ](https://github.com/yamaken37) |
 | Key-Sun Choi | Konyang University, South Korea | [ LinkedIn ](https://www.linkedin.com/in/key-sun-choi-9a94759/) |
 | Kiyoko Flora Aoki-Kinoshita | Soka University, Glycan and Life Systems Integration Center, Japan | [ LinkedIn ](https://jp.linkedin.com/in/kiyokof) |
 | Kohei Hidaka | Biological Resource Center, NITE (NBRC), Japan |  |
