@@ -21,7 +21,7 @@
 | Eric Gordon Prud'hommeaux | Leiden University Medical Center,  Netherlands | [ GitHub ](https://github.com/fhircat/fhir-sparql) |
 | Erick Antezana | UN International Computing Centre (UNICC), Spain | [ LinkedIn ](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [ LinkedIn ](https://www.linkedin.com/in/pubchem) |
-| Fernando Zhapa-Camacho | King Abdullah University of Science and Technology, Saudi Arabia | [ GitHub ](https://ferzcam.github.io/) |
+| Fernando Zhapa-Camacho | King Abdullah University of Science and Technology, Saudi Arabia | [ www ](https://ferzcam.github.io/) |
 | Gos Micklem | University of Cambridge, UK/DBCLS, Japan | [ LinkedIn ](https://www.linkedin.com/in/gosmicklem) |
 | Hiromi Kanegae | Research Center for Agricultural Information Technology, NARO, Japn | [ LinkedIn ](http://linkedin.com/in/hkanegae) |
 | Hirotaka Suetake | Sator, Inc., Japan | [ GitHub ](https://github.com/suecharo) |
