@@ -49,8 +49,7 @@
 | Norio Shinkai | RIKEN, Japan |  |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC), Netherlands | [ LinkedIn ](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips, Canada | [ LinkedIn ](https://www.linkedin.com/in/orion-buske/) |
-| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) Faculty of Medicine, Chiang Mai University, Thailand
-Thai Bioinformatics Research Network (TBRN), Thailand | [ GitHub ](https://github.com/baboment) |
+| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) Faculty of Medicine, Chiang Mai University, Thailand Thai Bioinformatics Research Network (TBRN), Thailand | [ GitHub ](https://github.com/baboment) |
 | Risa Otsuka | National Institute of Technology and Evaluation (NITE), Japan |  |
 | Russell Young Neches | Kyoto University Institute for Chemical Research, Japan | [ www ](https://vort.org/) |
 | Ruwan Rangika Liyanage | Soka University GaLSIC, Japan | [ LinkedIn ](www.linkedin.com/in/ruwan27) |
