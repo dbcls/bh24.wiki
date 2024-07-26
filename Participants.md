@@ -53,7 +53,7 @@
 | Risa Otsuka | National Institute of Technology and Evaluation (NITE), Japan |  |
 | Russell Young Neches | Kyoto University Institute for Chemical Research, Japan | [www](https://vort.org/) |
 | Ruwan Rangika Liyanage | Soka University GaLSIC, Japan | [LinkedIn](https://www.linkedin.com/in/ruwan27) |
-| SANTOSH TIRUNAGARI | European Bioinformatics Institute (EMBL-EBI), UK |  |
+| Santosh Tirunagari | European Bioinformatics Institute (EMBL-EBI), UK |  |
 | Satoshi Tanaka | Trans-IT, Japan |  |
 | Satoshi Onoda | YOHAK LLC, Japan | [Github](https://github.com/satoshionoda) |
 | Shin Kawano | Kitasato university, Japan |  |
