@@ -61,7 +61,6 @@
 | Soichi Ogishima | Tohoku Medical Megabank Organization, Tohoku University (ToMMo), Japan | [LinkedIn](https://www.linkedin.com/in/ogishima/) |
 | Surasak Sangkhathat | Translational Medicine Research Center-TMRC, Prince of Songkla University, Thailand | [GitHub](https://github.com/sasurasa/) |
 | Takatomo Fujisawa | Bioinformation and DDBJ Center, National Institute of Genetics, Japan | [LinkedIn](https://www.linkedin.com/in/takatomofujisawa/) |
-| Takeru Nakazato | National Institute of Technology and Evaluation (NITE), Japan | [LinkedIn](https://www.linkedin.com/in/takeru-nakazato-79b60019/) |
 | Tatsuya Kushida | RIKEN BioResource Research Center (RIKEN BRC), Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184/) |
 | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [GitHub](https://github.com/tom-tan) |
 | Tore Eriksson | Taisho Pharmaceutical, Japan | [LinkedIn](https://www.linkedin.com/in/toreeriksson) |
