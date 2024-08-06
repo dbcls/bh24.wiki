@@ -65,7 +65,7 @@
 | Surasak Sangkhathat | Translational Medicine Research Center-TMRC, Prince of Songkla University, Thailand | [GitHub](https://github.com/sasurasa/) |
 | Takatomo Fujisawa | Bioinformation and DDBJ Center, National Institute of Genetics, Japan | [LinkedIn](https://www.linkedin.com/in/takatomofujisawa/) |
 | Tatsuya Kushida | RIKEN BioResource Research Center (RIKEN BRC), Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184/) |
-| Thomas Liener | Independent, Austria | [LinkedIn](www.linkedin.com/in/thomas-liener) |
+| Thomas Liener | Independent, Austria | [LinkedIn](https://www.linkedin.com/in/thomas-liener) |
 | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [GitHub](https://github.com/tom-tan) |
 | Tore Eriksson | Taisho Pharmaceutical, Japan | [LinkedIn](https://www.linkedin.com/in/toreeriksson) |
 | Toyoyuki Takada | RIKEN BioResource Research Center, Japan |  |
