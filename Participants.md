@@ -16,6 +16,7 @@
 | Claudius Nanjo | Medontology, USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
 | Daisuke Satoh | Kamonohashi Inc., Japan | [GitHub](https://github.com/kamonohashi-inc) |
 | Daniel Fernández Álvarez | Web Semantics Oviedo (WESO), Spain | [LinkedIn](https://www.linkedin.com/in/daniel-fern%C3%A1ndez-%C3%A1lvarez-817121ab) |
+| David Steinberg | University of California Santa Cruz (UCSC) Genomics Institute, USA | [LinkedIn](https://www.linkedin.com/in/david4096/) |
 | Dorothy DeMore Ellis | RIKEN Center for Integrative Medical Sciences (RIKEN IMS), Japan | [LinkedIn](https://www.linkedin.com/in/dorothy-d-ellis/) |
 | Eisuke Dohi | National Center of Neurology and Psychiatry (NCNP), Japan | [LinkedIn](https://www.linkedin.com/in/dohi-eisuke-5873a183/) |
 | Eric Gordon Prud'hommeaux | Leiden University Medical Center,  Netherlands | [GitHub](https://github.com/fhircat/fhir-sparql) |
@@ -23,6 +24,7 @@
 | Evan Bolton | National Center for Biotechnology Information (NCBI), USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Fernando Zhapa-Camacho | King Abdullah University of Science and Technology, Saudi Arabia | [www](https://ferzcam.github.io/) |
 | Gos Micklem | University of Cambridge, UK/DBCLS, Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
+| Hannah Bast | University of Freiburg, Germany | [LinkedIn](https://www.linkedin.com/in/hannahbast) |
 | Hiromi Kanegae | Research Center for Agricultural Information Technology, NARO, Japn | [LinkedIn](http://linkedin.com/in/hkanegae) |
 | Hirotaka Suetake | Sator, Inc., Japan | [GitHub](https://github.com/suecharo) |
 | Hiroyuki Mishima | Department of Human Genetics, Atomic Bomb Disease Institute, Nagasaki University, Japan | [researchmap](https://researchmap.jp/misshie?lang=en) |
@@ -34,6 +36,7 @@
 | Key-Sun Choi | Konyang University, South Korea | [ LinkedIn ](https://www.linkedin.com/in/key-sun-choi-9a94759/) |
 | Kiyoko Flora Aoki-Kinoshita | Soka University, Glycan and Life Systems Integration Center, Japan | [LinkedIn](https://jp.linkedin.com/in/kiyokof) |
 | Kohei Hidaka | Biological Resource Center, NITE (NBRC), Japan |  |
+| Kozo Nishida | Tokyo University of Agriculture and Technology (TUAT), Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
 | Manabu Ishii | Genome Analytics Japan Inc. / TV, Japan |  |
 | Marlon Aldair Arciniega Sanchez | International Laboratory for Human Genome Research (LIIGH), Mexico | [LinkedIn](https://mx.linkedin.com/in/marlon-aldair-arciniega-31414323b) |
 | Masaaki Matsubara | The Noguchi Institute, Japan |  |
@@ -62,6 +65,7 @@
 | Surasak Sangkhathat | Translational Medicine Research Center-TMRC, Prince of Songkla University, Thailand | [GitHub](https://github.com/sasurasa/) |
 | Takatomo Fujisawa | Bioinformation and DDBJ Center, National Institute of Genetics, Japan | [LinkedIn](https://www.linkedin.com/in/takatomofujisawa/) |
 | Tatsuya Kushida | RIKEN BioResource Research Center (RIKEN BRC), Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184/) |
+| Thomas Liener | Independent, Austria | [LinkedIn](www.linkedin.com/in/thomas-liener) |
 | Tomoya Tanjo | Bioinformation and DDBJ Center (DDBJ), Japan | [GitHub](https://github.com/tom-tan) |
 | Tore Eriksson | Taisho Pharmaceutical, Japan | [LinkedIn](https://www.linkedin.com/in/toreeriksson) |
 | Toyoyuki Takada | RIKEN BioResource Research Center, Japan |  |
