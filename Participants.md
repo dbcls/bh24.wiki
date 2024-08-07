@@ -18,6 +18,7 @@
 | Daniel Fernández Álvarez | Web Semantics Oviedo (WESO), Spain | [LinkedIn](https://www.linkedin.com/in/daniel-fern%C3%A1ndez-%C3%A1lvarez-817121ab) |
 | David Steinberg | University of California Santa Cruz (UCSC) Genomics Institute, USA | [LinkedIn](https://www.linkedin.com/in/david4096/) |
 | Dorothy DeMore Ellis | RIKEN Center for Integrative Medical Sciences (RIKEN IMS), Japan | [LinkedIn](https://www.linkedin.com/in/dorothy-d-ellis/) |
+| Eiryo Kawakami | Chiba University, Japan | [GitHub](https://github.com/eiryo-kawakami) |
 | Eisuke Dohi | National Center of Neurology and Psychiatry (NCNP), Japan | [LinkedIn](https://www.linkedin.com/in/dohi-eisuke-5873a183/) |
 | Eric Gordon Prud'hommeaux | Leiden University Medical Center,  Netherlands | [GitHub](https://github.com/fhircat/fhir-sparql) |
 | Erick Antezana | UN International Computing Centre (UNICC), Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
