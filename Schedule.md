@@ -3,25 +3,25 @@
 - Sun, 25th August
   -  Opening workshop at the [Grandpark Hotel Excel Fukushima Ebisu](https://grandpark-ex.jp/fukushima/)
     - 12:30 Registration opens
-    - 13:00-17:00 Talks & Warm-up session
+    - 13:00-17:00 Warm-up session
       - Talks on essential information
       - Warm-up session for self-introduction
     - 17:00 move to the BioHackathon venue by bus
-    - 19:00 - 21:00 Dinner
+    - 19:00 - 21:00 Dinner　(@Sansuiso)
 - Mon, 26th August - Thu, 29th August
   - Hackathon
-  - 7:00 - 9:00  Breakfast
+  - 7:00 - 9:00  Breakfast (@Sansuiso)
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
   - 14:00 - 19:00 Hackathon
-  - 19:00 - 21:00 Dinner
+  - 19:00 - 21:00 Dinner (@Sansuiso)
 - Fri, 30th August
   - Hackathon and Writethon (aka BioHackrXiv-thon, summary write up)
-  - 7:00 - 9:00  Breakfast
+  - 7:00 - 9:00  Breakfast (@Sansuiso)
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
   - 14:00 - 19:00 Writethon
-  - 19:00 - 21:00 Dinner
+  - 19:00 - 21:00 Dinner (@Sansuiso)
 - Sat, 31st August
   - Final wrap-up
   - 09:00-12:00 Wrap-up
