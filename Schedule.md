@@ -1,27 +1,27 @@
 ## BioHackathon 2024 schedule
 
 - Sun, 25th August
-  -  Opening workshop at the [Grandpark Hotel Excel Fukushima Ebisu](https://grandpark-ex.jp/fukushima/)
+  -  Opening workshop at the [Grandpark Hotel Excel Fukushima Ebisu](https://grandpark-ex.jp/fukushima/)(@2F Sakura)
     - 12:30 Registration opens
     - 13:00-17:00 Warm-up session
       - Talks on essential information
       - Warm-up session for self-introduction
     - 17:00 move to the BioHackathon venue by bus
-    - 19:00 - 21:00 Dinner　(@Sansuiso)
+    - 19:00 - 21:00 Dinner　(@Sansuiso Shinobu-no)
 - Mon, 26th August - Thu, 29th August
   - Hackathon
-  - 7:00 - 9:00  Breakfast (@Sansuiso)
+  - 7:00 - 9:00  Breakfast (@Sansuiso Shintatsu)
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
-  - 14:00 - 19:00 Hackathon
-  - 19:00 - 21:00 Dinner (@Sansuiso)
+  - 14:00 - 18:00 Hackathon
+  - 18:00 - 20:00 Dinner (@Sansuiso Shinobu-no)
 - Fri, 30th August
   - Hackathon and Writethon (aka BioHackrXiv-thon, summary write up)
-  - 7:00 - 9:00  Breakfast (@Sansuiso)
+  - 7:00 - 9:00  Breakfast (@Sansuiso Shintatsu)
   - 9:00 - 13:00 Hackathon
   - 13:00 - 14:00 Lunch
-  - 14:00 - 19:00 Writethon
-  - 19:00 - 21:00 Dinner (@Sansuiso)
+  - 14:00 - 18:00 Writethon
+  - 18:00 - 20:00 Dinner (@Sansuiso Shinobu-no)
 - Sat, 31st August
   - Final wrap-up
   - 09:00-12:00 Wrap-up
