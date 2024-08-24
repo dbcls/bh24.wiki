@@ -26,6 +26,7 @@
 | Fernando Zhapa-Camacho | King Abdullah University of Science and Technology, Saudi Arabia | [www](https://ferzcam.github.io/) |
 | Gos Micklem | University of Cambridge, UK/DBCLS, Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
 | Hannah Bast | University of Freiburg, Germany | [LinkedIn](https://www.linkedin.com/in/hannahbast) |
+| Hikaru Nagazumi | Waseda University, Japan |  |
 | Hiromi Kanegae | Research Center for Agricultural Information Technology, NARO, Japn | [LinkedIn](http://linkedin.com/in/hkanegae) |
 | Hirotaka Suetake | Sator, Inc., Japan | [GitHub](https://github.com/suecharo) |
 | Hiroyuki Mishima | Department of Human Genetics, Atomic Bomb Disease Institute, Nagasaki University, Japan | [researchmap](https://researchmap.jp/misshie?lang=en) |
