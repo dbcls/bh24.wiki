@@ -2,7 +2,7 @@
 
 ### Self introduction
 
-Participants are required to prepare a self-introduction [Slide](to be prepared) by the opening workshop.
+Participants are required to prepare a self-introduction [Slide](https://docs.google.com/presentation/d/16XNAIh2MAXmaEXL7RXQvmtJyOFJ-UsQJkm_sRFWVhKg/edit?usp=sharing) by the opening workshop.
 
 ### Research projects
 
