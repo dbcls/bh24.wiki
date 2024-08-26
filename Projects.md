@@ -6,7 +6,7 @@ Participants are required to prepare a self-introduction [Slide](to be prepared)
 
 ### Research projects
 
-[Slides](to be prepared) and [Notes](to be prepared) will be used to form arbitrary groups and record developments.
+[Slides](https://docs.google.com/presentation/d/1TECHApv2VCUsufgb8QuvXmo2hbBGiJOcJ3VhDN5Rcoc/edit?usp=sharing) will be used to form arbitrary groups and record developments.
 
 * [R1] Multi-omics analysis on human genotype to phenotype that includes genomic, transcriptomic, epigenomic, proteomic, protein structures, and biochemical data.
 * [R2] Automated data analysis of other organisms including phylogenetic compositions, gene annotations, pathways, and growth conditions.
